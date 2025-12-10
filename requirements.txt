@@ -1,0 +1,7 @@
+# requirements.txt
+streamlit
+torch
+torchvision
+numpy
+pandas
+pillow
